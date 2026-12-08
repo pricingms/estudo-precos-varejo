@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estudo sobre preços no varejo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Sora:wght@500;600;700&amp;display=swap">
+<style>
+ 
+:root{color-scheme:light dark;--bg:light-dark(#F3F6FA,#0A1320);--card:light-dark(#FFFFFF,#101C2E);--soft:light-dark(#EDF2F8,#16243A);--ink:light-dark(#0E1B2E,#E7EDF6);--ink2:light-dark(#3F5068,#B2BFD2);--muted:light-dark(#6B7A90,#8392A8);--line:light-dark(#DCE3ED,#223249);--acc:light-dark(#2461B0,#5B9BE6);--acc2:light-dark(#3C7BCB,#7DB1EE);--accs:light-dark(#E2EBF7,#18304F);--navy:light-dark(#10294F,#08111E);--mark:light-dark(#B4BFCE,#4A5B74);--data:light-dark(#5E7391,#8196B4);--warm:light-dark(#D9A34A,#D9A34A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Figtree,sans-serif;font-weight:600;letter-spacing:-.01em;text-wrap:balance;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{background:linear-gradient(165deg,var(--accs) 0%,var(--bg) 72%);border-bottom:1px solid var(--line)}
+.hin{max-width:1040px;margin:0 auto;padding:clamp(36px,6vw,72px) 20px clamp(30px,4vw,52px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--acc);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 14px}
+.kick svg{flex:none}
+.hero h1{font-size:clamp(32px,5vw,48px);line-height:1.08;margin-top:16px}
+.lead{color:var(--ink2);font-size:17px;max-width:56ch;margin:16px 0 0}
+.time{display:flex;gap:14px;align-items:center;margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;max-width:470px;box-shadow:0 4px 16px rgba(16,41,79,.05)}
+.clk{width:46px;height:46px;flex:none;border-radius:12px;background:var(--accs);display:grid;place-items:center;color:var(--acc)}
+.time b{font-family:Sora,sans-serif;font-size:20px;font-weight:600;display:block;line-height:1.2}
+.time span{color:var(--ink2);font-size:14px}
+.art{width:100%;height:auto;display:block}
+.about{max-width:1040px;margin:0 auto;padding:28px 20px 0}
+.ab{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,28px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);box-shadow:0 4px 16px rgba(16,41,79,.04)}
+.ab h2{font-size:20px;margin-bottom:8px}
+.ab p{margin:0;color:var(--ink2);font-size:15.5px}
+.ab ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;align-content:center}
+.ab li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.45}
+.ab li i{flex:none;width:26px;height:26px;border-radius:8px;background:var(--accs);color:var(--acc);display:grid;place-items:center;font-style:normal;margin-top:1px}
+.ab li b{display:block;font-weight:600}
+.ab li span{color:var(--ink2)}
+@media(max-width:760px){.hin,.ab{grid-template-columns:1fr}.art{max-width:360px;margin:0 auto}}
+</style>
+<header class="hero"><div class="hin">
+  <div>
+    <span class="kick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>Pesquisa acadêmica</span>
+    <h1>Como a sua empresa acompanha o preço no varejo?</h1>
+    <p class="lead">Estamos ouvindo profissionais da indústria para entender, na prática, como preço e execução no varejo são acompanhados hoje e o que ainda faz falta. Não existe resposta certa: queremos a realidade da sua rotina.</p>
+    <div class="time"><span class="clk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>5 a 7 minutos</b><span>17 perguntas, quase todas de marcar. Só uma é obrigatória.</span></div></div>
+  </div>
+  <svg class="art" viewBox="0 0 400 320" role="img" aria-label="Ilustração de uma gôndola com etiquetas de preço">
+    <rect x="30" y="20" width="340" height="270" rx="18" fill="var(--card)" stroke="var(--line)"/>
+    <g fill="var(--soft)"><rect x="50" y="108" width="300" height="8" rx="4"/><rect x="50" y="198" width="300" height="8" rx="4"/><rect x="50" y="276" width="300" height="6" rx="3"/></g>
+    <g><rect x="64" y="52" width="40" height="56" rx="8" fill="var(--acc)" opacity=".85"/><rect x="112" y="40" width="34" height="68" rx="8" fill="var(--mark)"/><rect x="154" y="60" width="44" height="48" rx="8" fill="var(--acc2)" opacity=".55"/><rect x="206" y="46" width="36" height="62" rx="8" fill="var(--data)" opacity=".7"/><rect x="250" y="56" width="42" height="52" rx="8" fill="var(--acc)" opacity=".35"/><rect x="300" y="44" width="36" height="64" rx="8" fill="var(--mark)" opacity=".7"/></g>
+    <g><rect x="64" y="144" width="52" height="54" rx="8" fill="var(--data)" opacity=".55"/><rect x="124" y="132" width="38" height="66" rx="8" fill="var(--acc)" opacity=".7"/><rect x="170" y="150" width="46" height="48" rx="8" fill="var(--mark)"/><rect x="224" y="138" width="40" height="60" rx="8" fill="var(--acc2)" opacity=".45"/><rect x="272" y="148" width="62" height="50" rx="8" fill="var(--acc)" opacity=".25"/></g>
+    <g font-family="Sora,sans-serif" font-weight="600"><g transform="translate(150 96) rotate(-6)"><rect width="80" height="34" rx="8" fill="var(--card)" stroke="var(--acc)"/><text x="40" y="22" text-anchor="middle" font-size="14" fill="var(--acc)">R$ 12,90</text></g>
+    <g transform="translate(252 186) rotate(5)"><rect width="76" height="34" rx="8" fill="var(--card)" stroke="var(--warm)"/><text x="38" y="22" text-anchor="middle" font-size="14" fill="var(--warm)">R$ 9,49</text></g></g>
+    <g transform="translate(96 240)"><circle r="30" fill="var(--card)" stroke="var(--line)"/><circle r="14" fill="none" stroke="var(--navy)" stroke-width="5"/><path d="M10 10l12 12" stroke="var(--navy)" stroke-width="6" stroke-linecap="round"/></g>
+  </svg>
+</div></header>
+
+<div class="about"><div class="ab">
+  <div><h2>Sobre este estudo</h2><p>Este questionário faz parte de um estudo acadêmico de MBA sobre gestão de preços e execução comercial no varejo, como supermercados, farmácias e atacarejos. As respostas são usadas exclusivamente para fins de pesquisa: entender práticas, dificuldades e prioridades das equipes da indústria.</p></div>
+  <ul>
+    <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"/></svg></i><div><b>Uso exclusivamente acadêmico</b><span>Nada é vendido, repassado ou usado para contato comercial.</span></div></li>
+    <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"/></svg></i><div><b>Análise só no conjunto</b><span>Nenhuma resposta é apresentada de forma individual.</span></div></li>
+    <li><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"/></svg></i><div><b>Identificação opcional</b><span>Você pode responder sem informar empresa ou nome.</span></div></li>
+  </ul>
+</div></div>
+
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:8px 18px 80px}
+.prog{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);padding:14px 0 12px;margin-top:28px;border-bottom:1px solid var(--line)}
+.bar{height:6px;background:var(--line);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .3s}
+.prog small{display:flex;justify-content:space-between;margin-top:6px;color:var(--muted);font-size:13px}
+section.s{margin-top:34px}
+section.s .pt{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);margin-bottom:6px}
+section.s h2{font-size:22px;margin-bottom:4px}
+section.s>p{color:var(--ink2);margin:0 0 14px;font-size:15px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;margin-top:12px;box-shadow:0 1px 2px rgba(16,41,79,.05)}
+.q label.t,.q legend{font-weight:600;font-size:16px;display:block;margin-bottom:4px;padding:0}
+.q fieldset{border:0;margin:0;padding:0}
+.q .h{color:var(--muted);font-size:14px;margin:0 0 10px}
+.opc{font-weight:400;color:var(--muted);font-size:14px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;cursor:pointer;font-size:15px;line-height:1.35;background:var(--card)}
+.opt:hover{border-color:var(--acc2)}
+.opt input{margin:2px 0 0;accent-color:var(--acc);width:18px;height:18px;flex:none}
+.opt:has(input:checked){background:var(--accs);border-color:var(--acc)}
+input[type=text],textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+textarea{min-height:88px;resize:vertical}
+input:focus-visible,textarea:focus-visible,.opt:has(input:focus-visible),button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.req{color:var(--acc);font-weight:600}
+.lim{font-size:13px;color:var(--muted);margin-top:6px}
+.err{border-color:#BD433B!important}
+</style>
+<div class="wrap" id="wrap">
+<div class="prog"><div class="bar"><i id="pbar"></i></div><small><span id="ptxt">0 de 17 respondidas</span><span>rascunho salvo automaticamente</span></small></div>
+<form id="f" novalidate>
+<section class="s"><span class="pt">Parte 1 de 4</span><h2>Sobre você e a empresa</h2><p>Para entender o contexto de quem responde.</p>
+  <div class="q"><label class="t" for="empresa">1. Empresa <span class="opc">(opcional)</span></label><p class="h">Pode deixar em branco se preferir não identificar.</p><input type="text" id="empresa" name="empresa" maxlength="100" autocomplete="organization"></div>
+  <div class="q"><fieldset><legend>2. Em qual área você trabalha? <span class="opc">(opcional)</span></legend><div class="opts" data-r="area"></div></fieldset></div>
+  <div class="q"><fieldset><legend>3. Quantos SKUs (produtos ativos) a empresa vende no varejo?</legend><p class="h">Considere todos os canais em que vocês atuam: supermercados, farmácias, atacarejo e outros.</p><div class="opts" data-r="skus"></div></fieldset></div>
+  <div class="q"><fieldset><legend>4. Quantas redes de varejo são prioritárias para acompanhar?</legend><div class="opts" data-r="redes"></div></fieldset></div>
+</section>
+<section class="s"><span class="pt">Parte 2 de 4</span><h2>Como é hoje</h2><p>O ponto de partida.</p>
+  <div class="q"><fieldset><legend>5. Como vocês acompanham o preço no varejo hoje?</legend><p class="h">Marque todas que se aplicam.</p><div class="opts" data-c="hoje"></div></fieldset></div>
+  <div class="q"><fieldset><legend>6. Com que frequência essa informação chega?</legend><div class="opts" data-r="freq_hoje"></div></fieldset></div>
+  <div class="q"><fieldset><legend>7. Quais são as maiores dificuldades do processo atual?</legend><p class="h">Escolha até 3.</p><div class="opts" data-c="dores" data-max="3"></div><p class="lim" id="lim_dores"></p></fieldset></div>
+</section>
+<section class="s"><span class="pt">Parte 3 de 4</span><h2>O que é importante acompanhar</h2><p>As informações que mais pesam nas decisões.</p>
+  <div class="q"><fieldset><legend>8. O que é mais importante monitorar?</legend><p class="h">Escolha até 4, as que mudam decisões de verdade.</p><div class="opts" data-c="frentes" data-max="4"></div><p class="lim" id="lim_frentes"></p></fieldset></div>
+  <div class="q"><fieldset><legend>9. Vocês têm preço sugerido de venda (PSV) por produto?</legend><div class="opts" data-r="psv"></div></fieldset></div>
+  <div class="q"><fieldset><legend>10. Vocês têm a lista de concorrentes de cada produto?</legend><div class="opts" data-r="conc"></div></fieldset></div>
+  <div class="q"><fieldset><legend>11. Quais canais precisam ser acompanhados?</legend><p class="h">Marque todas que se aplicam.</p><div class="opts" data-c="canais"></div></fieldset></div>
+  <div class="q"><label class="t" for="regioes">12. Quais regiões ou praças são prioritárias?</label><p class="h">Ex.: interior de SP, Campinas e Ribeirão Preto</p><input type="text" id="regioes" name="regioes" maxlength="200"></div>
+</section>
+<section class="s"><span class="pt">Parte 4 de 4</span><h2>Como a informação é usada</h2><p>Quem usa, quando e para quê.</p>
+  <div class="q"><fieldset><legend>13. Quem na empresa usa ou usaria essas informações?</legend><p class="h">Marque todas que se aplicam.</p><div class="opts" data-c="quem"></div></fieldset></div>
+  <div class="q"><fieldset><legend>14. Com que frequência vocês precisam dessa informação?</legend><div class="opts" data-r="freq"></div></fieldset></div>
+  <div class="q"><fieldset><legend>15. Em que formato preferem receber?</legend><p class="h">Marque todas que se aplicam.</p><div class="opts" data-c="entrega"></div></fieldset></div>
+  <div class="q"><label class="t" for="tres">16. Se recebessem só 3 informações toda segunda-feira, quais seriam? <span class="req">*</span></label><p class="h">Escreva do seu jeito. Ex.: "quais redes estão vendendo meu produto abaixo do preço sugerido".</p><textarea id="tres" name="tres" maxlength="800"></textarea></div>
+  <div class="q"><label class="t" for="decisao">17. Que decisão vocês tomariam com essa informação que hoje não conseguem tomar?</label><p class="h">Ex.: renegociar verba com uma rede, ajustar o preço sugerido de uma região, cobrar a execução de uma promoção.</p><textarea id="decisao" name="decisao" maxlength="800"></textarea></div>
+</section>
+
+<style>
+.send{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button{font:inherit;font-size:16px;border-radius:10px;min-height:46px;padding:10px 18px;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button.pri{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600;padding:12px 26px}
+button.pri:hover{background:var(--navy);border-color:var(--navy)}
+button:disabled{opacity:.6;cursor:default}
+.msg{flex-basis:100%;font-size:15px;color:var(--ink2);margin:0}
+</style>
+<div class="send"><button type="submit" class="pri" id="btnSend">Enviar respostas</button><button type="button" id="btnClear">Limpar</button><p class="msg" id="msg" role="status"></p></div>
+</form>
+</div>
+
+<style>
+.thanks{min-height:100vh;display:grid;place-items:center;padding:40px 20px;background:radial-gradient(ellipse at 50% 0%,var(--accs) 0%,var(--bg) 65%)}
+.tk{max-width:620px;text-align:center}
+.tk svg{width:min(340px,80vw);height:auto;display:block;margin:0 auto 18px}
+.tk h1{font-size:clamp(30px,5vw,42px);line-height:1.1}
+.tk p{color:var(--ink2);font-size:17px;margin:14px auto 0;max-width:52ch}
+.tk .note{font-size:14px;color:var(--muted);margin-top:20px}
+.conf{transform-origin:center;animation:pop .9s cubic-bezier(.2,.8,.3,1.2) both}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.6)}to{opacity:1;transform:none}}
+.chk{stroke-dasharray:60;stroke-dashoffset:60;animation:draw .7s .35s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+</style>
+<section class="thanks" id="done" hidden aria-live="polite"><div class="tk">
+  <svg viewBox="0 0 340 260" role="img" aria-label="Prancheta com o questionário concluído e confetes">
+    <ellipse cx="170" cy="236" rx="110" ry="12" fill="var(--line)" opacity=".7"/>
+    <g class="conf"><rect x="40" y="40" width="12" height="6" rx="2" fill="var(--acc)" transform="rotate(-25 46 43)"/><rect x="286" y="58" width="12" height="6" rx="2" fill="var(--warm)" transform="rotate(30 292 61)"/><circle cx="70" cy="120" r="5" fill="var(--warm)"/><circle cx="272" cy="132" r="5" fill="var(--acc2)"/><rect x="58" y="176" width="10" height="5" rx="2" fill="var(--data)" transform="rotate(40 63 178)"/><rect x="278" y="190" width="10" height="5" rx="2" fill="var(--acc)" transform="rotate(-35 283 192)"/><circle cx="104" cy="30" r="4" fill="var(--acc2)"/><circle cx="246" cy="24" r="4" fill="var(--warm)"/><path d="M300 104l6 6M306 104l-6 6" stroke="var(--acc)" stroke-width="2.4" stroke-linecap="round"/><path d="M34 86l6 6M40 86l-6 6" stroke="var(--warm)" stroke-width="2.4" stroke-linecap="round"/></g>
+    <rect x="102" y="34" width="136" height="186" rx="16" fill="var(--navy)"/>
+    <rect x="114" y="50" width="112" height="160" rx="10" fill="var(--card)"/>
+    <rect x="140" y="26" width="60" height="22" rx="8" fill="var(--acc)"/>
+    <g fill="var(--soft)"><rect x="130" y="128" width="80" height="8" rx="4"/><rect x="130" y="146" width="64" height="8" rx="4"/><rect x="130" y="164" width="72" height="8" rx="4"/><rect x="130" y="182" width="50" height="8" rx="4"/></g>
+    <circle cx="170" cy="88" r="26" fill="var(--accs)"/>
+    <path class="chk" d="M158 88l8 8 16-18" fill="none" stroke="var(--acc)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(232 176) rotate(18)"><rect x="-6" y="-46" width="12" height="62" rx="3" fill="var(--warm)"/><path d="M-6 16l6 12 6-12z" fill="var(--mark)"/><rect x="-6" y="-52" width="12" height="8" rx="3" fill="var(--data)"/></g>
+  </svg>
+  <h1>Muito obrigado pela sua colaboração!</h1>
+  <p>Suas respostas foram registradas e vão contribuir diretamente para o estudo. O tempo e a experiência que você dedicou aqui fazem toda a diferença para a qualidade da pesquisa.</p>
+  <p class="note" id="doneNote">Você já pode fechar esta página.</p>
+</div></section>
+
+<script>
+{
+const SCRIPT_URL='https://script.google.com/macros/s/AKfycbz5cvPFeJz3Cp4oTo5zwUuXszXPO37fxbVDZ6UQ3RUNTwFlGEGk_B5wLq7TOQMOf3Y/exec';
+const Q={
+ area:['Comercial / Key account','Trade Marketing','Pricing / Revenue Management','Marketing / Marca','Diretoria','Outra'],
+ skus:['Até 50','51 a 200','201 a 1.000','Mais de 1.000'],
+ redes:['Até 5','6 a 20','21 a 50','Mais de 50'],
+ hoje:['Promotores ou vendedores na loja','Empresa de pesquisa ou auditoria','Dados de sell-out da rede (portal do varejista)','Nielsen, Scanntech ou similar','Consulta manual em sites e apps','Não acompanhamos de forma estruturada'],
+ freq_hoje:['Diária','Semanal','Quinzenal ou mensal','Só quando há problema'],
+ dores:['A informação chega atrasada','Cobre poucas lojas ou redes','Custa caro','Não mostra os concorrentes','Dá trabalho analisar e consolidar','Não cobre o online (sites, apps, iFood)','Não sabemos se a promoção foi executada','Dados pouco confiáveis'],
+ frentes:['Preço praticado vs. preço sugerido (PSV)','Meu preço vs. concorrentes','Ruptura e presença do produto','Execução das promoções negociadas','Frequência e profundidade de ofertas','Participação no sortimento (prateleira digital)','Lançamentos dos concorrentes','Diferença de preço entre regiões e canais'],
+ psv:['Sim, por região ou canal','Sim, um preço único','Só para parte do portfólio','Não temos'],
+ conc:['Sim, mapeada por produto','Parcial, só para os principais','Só por categoria ou marca','Não temos'],
+ canais:['Loja física','Site e app do varejista','iFood, Rappi e similares','Atacarejo','Farmácias e drogarias','Outros canais'],
+ quem:['Key account / Comercial','Trade Marketing','Pricing / Revenue Management','Marketing / Marca','Diretoria','Promotores e equipe de campo'],
+ freq:['Diária','Semanal','Quinzenal','Mensal'],
+ entrega:['Painel para consultar','Alertas por e-mail ou WhatsApp','Relatório semanal em PDF','Planilha Excel','Integração com o BI da empresa']
+};
+const KEYS=['empresa','area','skus','redes','hoje','freq_hoje','dores','frentes','psv','conc','canais','regioes','quem','freq','entrega','tres','decisao'];
+const TOTAL=KEYS.length;const LS='estudoPrecosVarejo';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.querySelectorAll('[data-r],[data-c]').forEach(el=>{const k=el.dataset.r||el.dataset.c;const multi=!!el.dataset.c;
+  el.innerHTML=Q[k].map((t,i)=>`<label class="opt"><input type="${multi?'checkbox':'radio'}" name="${k}" value="${esc(t)}" id="${k}_${i}"><span>${esc(t)}</span></label>`).join('')});
+const f=document.getElementById('f');
+function read(){const o={};KEYS.forEach(k=>{const els=f.querySelectorAll(`[name="${k}"]`);if(!els.length)return;const e0=els[0];
+  if(e0.type==='checkbox')o[k]=[...els].filter(x=>x.checked).map(x=>x.value);else if(e0.type==='radio'){const c=[...els].find(x=>x.checked);o[k]=c?c.value:''}else o[k]=e0.value.trim()});return o}
+function write(o){KEYS.forEach(k=>{const els=f.querySelectorAll(`[name="${k}"]`);if(!els.length||o[k]==null)return;const e0=els[0];
+  if(e0.type==='checkbox')els.forEach(x=>x.checked=o[k].includes(x.value));else if(e0.type==='radio')els.forEach(x=>x.checked=x.value===o[k]);else e0.value=o[k]})}
+const filled=o=>KEYS.filter(k=>Array.isArray(o[k])?o[k].length:!!o[k]).length;
+function prog(){const o=read();const n=filled(o);document.getElementById('pbar').style.width=(n/TOTAL*100)+'%';document.getElementById('ptxt').textContent=`${n} de ${TOTAL} respondidas`;
+  ['dores','frentes'].forEach(k=>{const el=f.querySelector(`[data-c="${k}"]`);const max=+el.dataset.max;const c=o[k].length;document.getElementById('lim_'+k).textContent=c?`${c} de ${max} escolhidas`:'';
+    el.querySelectorAll('input').forEach(x=>{x.disabled=!x.checked&&c>=max;x.closest('.opt').style.opacity=x.disabled?.5:1})});
+  try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}}
+try{const d=JSON.parse(localStorage.getItem(LS)||'null');if(d)write(d)}catch(e){}
+prog();f.addEventListener('input',prog);f.addEventListener('change',prog);
+const msg=t=>document.getElementById('msg').textContent=t;
+document.getElementById('btnClear').addEventListener('click',e=>{const b=e.currentTarget;if(b.dataset.s!=='1'){b.dataset.s='1';b.textContent='Confirmar limpeza';setTimeout(()=>{b.dataset.s='';b.textContent='Limpar'},4000);return}
+  f.reset();b.dataset.s='';b.textContent='Limpar';prog();msg('Formulário limpo.')});
+const inGoogle=()=>!!(window.google&&google.script&&google.script.run);
+const hasUrl=()=>/^https:\/\/script\.google\.com\//.test(SCRIPT_URL);
+function enviar(o){if(hasUrl())return fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(o)});
+  if(inGoogle())return new Promise((ok,ko)=>google.script.run.withSuccessHandler(ok).withFailureHandler(ko).salvar(o));
+  return Promise.resolve('previa')}
+f.addEventListener('submit',async e=>{e.preventDefault();const o=read();const el=document.getElementById('tres');
+  if(!o.tres){el.classList.add('err');el.focus();msg('Responda a pergunta 16, marcada com *.');return}el.classList.remove('err');
+  if(filled(o)<8){msg('Responda pelo menos metade das perguntas para enviar.');return}
+  const b=document.getElementById('btnSend');b.disabled=true;msg('Enviando...');
+  try{const r=await enviar(o);try{localStorage.removeItem(LS)}catch(err){}
+    if(r==='previa')document.getElementById('doneNote').textContent='Prévia: nesta versão as respostas não são gravadas.';
+    document.getElementById('wrap').hidden=true;document.querySelector('.hero').hidden=true;document.querySelector('.about').hidden=true;document.getElementById('done').hidden=false;window.scrollTo(0,0)}
+  catch(err){msg('Não foi possível enviar. Verifique a conexão e tente de novo.')}finally{b.disabled=false}});
+}
+</script>
+</body></html>
